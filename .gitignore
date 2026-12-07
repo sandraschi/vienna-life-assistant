@@ -112,3 +112,7 @@ _dashboard/
 # Playwright
 web_sota/test-results/
 web_sota/playwright-report/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
